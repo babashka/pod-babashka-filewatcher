@@ -4,6 +4,10 @@ A [babashka pod](https://github.com/babashka/babashka.pods)
 for watching files. Implemented using the Rust
 [notify](https://github.com/notify-rs/notify) library.
 
+Use [babashka.filewatcher](https://github.com/babashka/filewatcher) instead of
+this pod. It requires babashka 1.13.220 or newer. See
+[Migrating from pods](https://github.com/babashka/filewatcher#migrating-from-pods).
+
 ## Install
 
 The following installation methods are available:
